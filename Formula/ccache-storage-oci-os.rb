@@ -1,8 +1,8 @@
 class CcacheStorageOciOs < Formula
   desc "Ccache OCI Object Storage storage helper"
   homepage "https://github.com/ccache/ccache-storage-oci-os"
-  url "https://github.com/ccache/ccache-storage-oci-os/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "bbd6cf12084b635e591e716b00219c6788e8479b3363ab9b54d8e54ea258dd46"
+  url "https://github.com/ccache/ccache-storage-oci-os/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "55831f74613329bd5210a47d6f5dabfb95e23bb03d5e5dbdfd096fecadfba3cc"
   license "MIT"
 
   bottle do
