@@ -1,8 +1,8 @@
 class CcacheStorageRedis < Formula
   desc "Ccache Redis storage helper"
   homepage "https://github.com/ccache/ccache-storage-redis"
-  url "https://github.com/ccache/ccache-storage-redis/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "56cd23972860ba2caa17efffcff31dc9a327cfd717217ab680cac8e94871c006"
+  url "https://github.com/ccache/ccache-storage-redis/archive/refs/tags/v1.0.tar.gz"
+  sha256 "955d2a8b7f034c1524b541e8de39f1be9aa65715e20df9cbc3e6dac4f85021ec"
   license "MIT"
 
   depends_on "go" => :build
