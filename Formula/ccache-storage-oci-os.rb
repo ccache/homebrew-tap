@@ -5,12 +5,6 @@ class CcacheStorageOciOs < Formula
   sha256 "55831f74613329bd5210a47d6f5dabfb95e23bb03d5e5dbdfd096fecadfba3cc"
   license "MIT"
 
-  bottle do
-    root_url "https://github.com/ccache/homebrew-tap/releases/download/ccache-storage-oci-os-0.1.1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "79b082e12397de41e7bb74b632a3b9fa2eac7a9d1c5d12b55374d0210cd72492"
-    sha256 cellar: :any,                 x86_64_linux: "7b68a566d52e24bc1ba66a6d181cfb27ee32f1977ca959b92216c05ca3377c16"
-  end
-
   depends_on "go" => :build
 
   deny_network_access!
